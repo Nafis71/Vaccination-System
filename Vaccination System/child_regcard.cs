@@ -15,7 +15,7 @@ namespace Vaccination_System
         public child_regcard()
         {
             InitializeComponent();
-            Doze();
+           timer1.Start();
             
         }
 
@@ -111,6 +111,12 @@ namespace Vaccination_System
             gender.Text = "value";
             regdate.Text = "value";
             this.Close();
+        }
+
+        private void timer1_Tick(object sender, EventArgs e)
+        {
+            timer1.Stop();
+            Doze();
         }
     }
 }

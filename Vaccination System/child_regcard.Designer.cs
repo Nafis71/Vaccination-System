@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(child_regcard));
             this.label5 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
@@ -47,7 +48,6 @@
             this.label16 = new System.Windows.Forms.Label();
             this.label15 = new System.Windows.Forms.Label();
             this.label14 = new System.Windows.Forms.Label();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.label22 = new System.Windows.Forms.Label();
             this.regdate = new System.Windows.Forms.Label();
             this.label37 = new System.Windows.Forms.Label();
@@ -63,9 +63,7 @@
             this.printPreviewDialog1 = new System.Windows.Forms.PrintPreviewDialog();
             this.printDocument1 = new System.Drawing.Printing.PrintDocument();
             this.label3 = new System.Windows.Forms.Label();
-            this.goback = new FontAwesome.Sharp.IconButton();
             this.label30 = new System.Windows.Forms.Label();
-            this.print = new FontAwesome.Sharp.IconButton();
             this.center = new System.Windows.Forms.Label();
             this.gender = new System.Windows.Forms.Label();
             this.mname = new System.Windows.Forms.Label();
@@ -73,6 +71,9 @@
             this.label38 = new System.Windows.Forms.Label();
             this.birthno = new System.Windows.Forms.Label();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.pnum = new System.Windows.Forms.Label();
+            this.label35 = new System.Windows.Forms.Label();
+            this.label34 = new System.Windows.Forms.Label();
             this.fname = new System.Windows.Forms.Label();
             this.name = new System.Windows.Forms.Label();
             this.regno = new System.Windows.Forms.Label();
@@ -87,13 +88,14 @@
             this.label6 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.groupBox3 = new System.Windows.Forms.GroupBox();
-            this.label34 = new System.Windows.Forms.Label();
-            this.label35 = new System.Windows.Forms.Label();
-            this.pnum = new System.Windows.Forms.Label();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.goback = new FontAwesome.Sharp.IconButton();
+            this.print = new FontAwesome.Sharp.IconButton();
+            this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.groupBox2.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.groupBox1.SuspendLayout();
             this.groupBox3.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
             // label5
@@ -291,16 +293,6 @@
             this.label14.TabIndex = 14;
             this.label14.Text = "Doze 1";
             // 
-            // pictureBox1
-            // 
-            this.pictureBox1.Image = global::Vaccination_System.Properties.Resources.Covid_19_Vaccination_System_logos_transparent;
-            this.pictureBox1.Location = new System.Drawing.Point(674, 368);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(131, 124);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pictureBox1.TabIndex = 71;
-            this.pictureBox1.TabStop = false;
-            // 
             // label22
             // 
             this.label22.AutoSize = true;
@@ -445,29 +437,6 @@
             this.label3.TabIndex = 3;
             this.label3.Text = "I have been informed online and in person.";
             // 
-            // goback
-            // 
-            this.goback.BackColor = System.Drawing.Color.Transparent;
-            this.goback.Cursor = System.Windows.Forms.Cursors.Default;
-            this.goback.FlatAppearance.BorderColor = System.Drawing.Color.Crimson;
-            this.goback.FlatAppearance.BorderSize = 0;
-            this.goback.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Transparent;
-            this.goback.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Transparent;
-            this.goback.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.goback.Font = new System.Drawing.Font("Roboto", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.goback.ForeColor = System.Drawing.Color.Crimson;
-            this.goback.IconChar = FontAwesome.Sharp.IconChar.ArrowCircleLeft;
-            this.goback.IconColor = System.Drawing.Color.Crimson;
-            this.goback.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            this.goback.IconSize = 31;
-            this.goback.Location = new System.Drawing.Point(748, 51);
-            this.goback.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
-            this.goback.Name = "goback";
-            this.goback.Size = new System.Drawing.Size(57, 38);
-            this.goback.TabIndex = 72;
-            this.goback.UseVisualStyleBackColor = false;
-            this.goback.Click += new System.EventHandler(this.goback_Click);
-            // 
             // label30
             // 
             this.label30.AutoSize = true;
@@ -477,28 +446,6 @@
             this.label30.Size = new System.Drawing.Size(171, 18);
             this.label30.TabIndex = 15;
             this.label30.Text = "Vaccine Borrower\'s Sign";
-            // 
-            // print
-            // 
-            this.print.BackColor = System.Drawing.Color.Snow;
-            this.print.Cursor = System.Windows.Forms.Cursors.Default;
-            this.print.FlatAppearance.BorderColor = System.Drawing.Color.YellowGreen;
-            this.print.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.print.Font = new System.Drawing.Font("Roboto", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.print.ForeColor = System.Drawing.Color.ForestGreen;
-            this.print.IconChar = FontAwesome.Sharp.IconChar.Print;
-            this.print.IconColor = System.Drawing.Color.ForestGreen;
-            this.print.IconFont = FontAwesome.Sharp.IconFont.Auto;
-            this.print.IconSize = 23;
-            this.print.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.print.Location = new System.Drawing.Point(434, 414);
-            this.print.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
-            this.print.Name = "print";
-            this.print.Size = new System.Drawing.Size(114, 45);
-            this.print.TabIndex = 70;
-            this.print.Text = "Print";
-            this.print.UseVisualStyleBackColor = false;
-            this.print.Click += new System.EventHandler(this.print_Click);
             // 
             // center
             // 
@@ -593,6 +540,36 @@
             this.groupBox1.TabIndex = 66;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Info";
+            // 
+            // pnum
+            // 
+            this.pnum.AutoSize = true;
+            this.pnum.Font = new System.Drawing.Font("Bahnschrift", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.pnum.Location = new System.Drawing.Point(156, 146);
+            this.pnum.Name = "pnum";
+            this.pnum.Size = new System.Drawing.Size(44, 18);
+            this.pnum.TabIndex = 29;
+            this.pnum.Text = "value";
+            // 
+            // label35
+            // 
+            this.label35.AutoSize = true;
+            this.label35.Font = new System.Drawing.Font("Bahnschrift", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label35.Location = new System.Drawing.Point(139, 146);
+            this.label35.Name = "label35";
+            this.label35.Size = new System.Drawing.Size(11, 18);
+            this.label35.TabIndex = 28;
+            this.label35.Text = ":";
+            // 
+            // label34
+            // 
+            this.label34.AutoSize = true;
+            this.label34.Font = new System.Drawing.Font("Bahnschrift", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label34.Location = new System.Drawing.Point(5, 146);
+            this.label34.Name = "label34";
+            this.label34.Size = new System.Drawing.Size(121, 18);
+            this.label34.TabIndex = 27;
+            this.label34.Text = "Parent\'s Number";
             // 
             // fname
             // 
@@ -745,35 +722,64 @@
             this.groupBox3.TabIndex = 68;
             this.groupBox3.TabStop = false;
             // 
-            // label34
+            // pictureBox1
             // 
-            this.label34.AutoSize = true;
-            this.label34.Font = new System.Drawing.Font("Bahnschrift", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label34.Location = new System.Drawing.Point(5, 146);
-            this.label34.Name = "label34";
-            this.label34.Size = new System.Drawing.Size(121, 18);
-            this.label34.TabIndex = 27;
-            this.label34.Text = "Parent\'s Number";
+            this.pictureBox1.Image = global::Vaccination_System.Properties.Resources.Covid_19_Vaccination_System_logos_transparent;
+            this.pictureBox1.Location = new System.Drawing.Point(674, 368);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(131, 124);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox1.TabIndex = 71;
+            this.pictureBox1.TabStop = false;
             // 
-            // label35
+            // goback
             // 
-            this.label35.AutoSize = true;
-            this.label35.Font = new System.Drawing.Font("Bahnschrift", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label35.Location = new System.Drawing.Point(139, 146);
-            this.label35.Name = "label35";
-            this.label35.Size = new System.Drawing.Size(11, 18);
-            this.label35.TabIndex = 28;
-            this.label35.Text = ":";
+            this.goback.BackColor = System.Drawing.Color.Transparent;
+            this.goback.Cursor = System.Windows.Forms.Cursors.Default;
+            this.goback.FlatAppearance.BorderColor = System.Drawing.Color.Crimson;
+            this.goback.FlatAppearance.BorderSize = 0;
+            this.goback.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Transparent;
+            this.goback.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Transparent;
+            this.goback.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.goback.Font = new System.Drawing.Font("Roboto", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.goback.ForeColor = System.Drawing.Color.Crimson;
+            this.goback.IconChar = FontAwesome.Sharp.IconChar.ArrowCircleLeft;
+            this.goback.IconColor = System.Drawing.Color.Crimson;
+            this.goback.IconFont = FontAwesome.Sharp.IconFont.Auto;
+            this.goback.IconSize = 31;
+            this.goback.Location = new System.Drawing.Point(748, 51);
+            this.goback.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            this.goback.Name = "goback";
+            this.goback.Size = new System.Drawing.Size(57, 38);
+            this.goback.TabIndex = 72;
+            this.goback.UseVisualStyleBackColor = false;
+            this.goback.Click += new System.EventHandler(this.goback_Click);
             // 
-            // pnum
+            // print
             // 
-            this.pnum.AutoSize = true;
-            this.pnum.Font = new System.Drawing.Font("Bahnschrift", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.pnum.Location = new System.Drawing.Point(156, 146);
-            this.pnum.Name = "pnum";
-            this.pnum.Size = new System.Drawing.Size(44, 18);
-            this.pnum.TabIndex = 29;
-            this.pnum.Text = "value";
+            this.print.BackColor = System.Drawing.Color.Snow;
+            this.print.Cursor = System.Windows.Forms.Cursors.Default;
+            this.print.FlatAppearance.BorderColor = System.Drawing.Color.YellowGreen;
+            this.print.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.print.Font = new System.Drawing.Font("Roboto", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.print.ForeColor = System.Drawing.Color.ForestGreen;
+            this.print.IconChar = FontAwesome.Sharp.IconChar.Print;
+            this.print.IconColor = System.Drawing.Color.ForestGreen;
+            this.print.IconFont = FontAwesome.Sharp.IconFont.Auto;
+            this.print.IconSize = 23;
+            this.print.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.print.Location = new System.Drawing.Point(434, 414);
+            this.print.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            this.print.Name = "print";
+            this.print.Size = new System.Drawing.Size(114, 45);
+            this.print.TabIndex = 70;
+            this.print.Text = "Print";
+            this.print.UseVisualStyleBackColor = false;
+            this.print.Click += new System.EventHandler(this.print_Click);
+            // 
+            // timer1
+            // 
+            this.timer1.Tick += new System.EventHandler(this.timer1_Tick);
             // 
             // child_regcard
             // 
@@ -796,11 +802,11 @@
             this.Text = "Form2";
             this.groupBox2.ResumeLayout(false);
             this.groupBox2.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
             this.groupBox3.ResumeLayout(false);
             this.groupBox3.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -869,5 +875,6 @@
         public System.Windows.Forms.Label pnum;
         private System.Windows.Forms.Label label35;
         private System.Windows.Forms.Label label34;
+        private System.Windows.Forms.Timer timer1;
     }
 }

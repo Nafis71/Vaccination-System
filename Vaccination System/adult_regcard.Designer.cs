@@ -28,9 +28,13 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(adult_regcard));
             this.label1 = new System.Windows.Forms.Label();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.birthno = new System.Windows.Forms.Label();
+            this.label39 = new System.Windows.Forms.Label();
+            this.label38 = new System.Windows.Forms.Label();
             this.birthdate = new System.Windows.Forms.Label();
             this.label35 = new System.Windows.Forms.Label();
             this.label34 = new System.Windows.Forms.Label();
@@ -87,9 +91,7 @@
             this.goback = new FontAwesome.Sharp.IconButton();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.print = new FontAwesome.Sharp.IconButton();
-            this.label38 = new System.Windows.Forms.Label();
-            this.label39 = new System.Windows.Forms.Label();
-            this.birthno = new System.Windows.Forms.Label();
+            this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.groupBox1.SuspendLayout();
             this.groupBox2.SuspendLayout();
             this.groupBox3.SuspendLayout();
@@ -139,6 +141,36 @@
             this.groupBox1.TabIndex = 1;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Info";
+            // 
+            // birthno
+            // 
+            this.birthno.AutoSize = true;
+            this.birthno.Font = new System.Drawing.Font("Bahnschrift", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.birthno.Location = new System.Drawing.Point(156, 186);
+            this.birthno.Name = "birthno";
+            this.birthno.Size = new System.Drawing.Size(44, 18);
+            this.birthno.TabIndex = 26;
+            this.birthno.Text = "value";
+            // 
+            // label39
+            // 
+            this.label39.AutoSize = true;
+            this.label39.Font = new System.Drawing.Font("Bahnschrift", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label39.Location = new System.Drawing.Point(139, 186);
+            this.label39.Name = "label39";
+            this.label39.Size = new System.Drawing.Size(11, 18);
+            this.label39.TabIndex = 25;
+            this.label39.Text = ":";
+            // 
+            // label38
+            // 
+            this.label38.AutoSize = true;
+            this.label38.Font = new System.Drawing.Font("Bahnschrift", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label38.Location = new System.Drawing.Point(6, 186);
+            this.label38.Name = "label38";
+            this.label38.Size = new System.Drawing.Size(137, 18);
+            this.label38.TabIndex = 24;
+            this.label38.Text = "Birth Certificate No";
             // 
             // birthdate
             // 
@@ -392,9 +424,9 @@
             this.doze2date.Font = new System.Drawing.Font("Bahnschrift", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.doze2date.Location = new System.Drawing.Point(260, 93);
             this.doze2date.Name = "doze2date";
-            this.doze2date.Size = new System.Drawing.Size(44, 18);
+            this.doze2date.Size = new System.Drawing.Size(85, 18);
             this.doze2date.TabIndex = 25;
-            this.doze2date.Text = "value";
+            this.doze2date.Text = "Fetching.......";
             // 
             // doze2
             // 
@@ -402,9 +434,9 @@
             this.doze2.Font = new System.Drawing.Font("Bahnschrift", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.doze2.Location = new System.Drawing.Point(82, 93);
             this.doze2.Name = "doze2";
-            this.doze2.Size = new System.Drawing.Size(44, 18);
+            this.doze2.Size = new System.Drawing.Size(85, 18);
             this.doze2.TabIndex = 24;
-            this.doze2.Text = "value";
+            this.doze2.Text = "Fetching.......";
             // 
             // doze1date
             // 
@@ -412,9 +444,9 @@
             this.doze1date.Font = new System.Drawing.Font("Bahnschrift", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.doze1date.Location = new System.Drawing.Point(260, 59);
             this.doze1date.Name = "doze1date";
-            this.doze1date.Size = new System.Drawing.Size(44, 18);
+            this.doze1date.Size = new System.Drawing.Size(85, 18);
             this.doze1date.TabIndex = 23;
-            this.doze1date.Text = "value";
+            this.doze1date.Text = "Fetching.......";
             // 
             // doze1
             // 
@@ -422,9 +454,9 @@
             this.doze1.Font = new System.Drawing.Font("Bahnschrift", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.doze1.Location = new System.Drawing.Point(82, 59);
             this.doze1.Name = "doze1";
-            this.doze1.Size = new System.Drawing.Size(44, 18);
+            this.doze1.Size = new System.Drawing.Size(85, 18);
             this.doze1.TabIndex = 22;
-            this.doze1.Text = "value";
+            this.doze1.Text = "Fetching.......";
             // 
             // vacname
             // 
@@ -432,9 +464,9 @@
             this.vacname.Font = new System.Drawing.Font("Bahnschrift", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.vacname.Location = new System.Drawing.Point(132, 23);
             this.vacname.Name = "vacname";
-            this.vacname.Size = new System.Drawing.Size(44, 18);
+            this.vacname.Size = new System.Drawing.Size(166, 18);
             this.vacname.TabIndex = 21;
-            this.vacname.Text = "value";
+            this.vacname.Text = "Fetching... (Please Wait)";
             // 
             // label33
             // 
@@ -749,35 +781,9 @@
             this.print.UseVisualStyleBackColor = false;
             this.print.Click += new System.EventHandler(this.print_Click);
             // 
-            // label38
+            // timer1
             // 
-            this.label38.AutoSize = true;
-            this.label38.Font = new System.Drawing.Font("Bahnschrift", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label38.Location = new System.Drawing.Point(6, 186);
-            this.label38.Name = "label38";
-            this.label38.Size = new System.Drawing.Size(137, 18);
-            this.label38.TabIndex = 24;
-            this.label38.Text = "Birth Certificate No";
-            // 
-            // label39
-            // 
-            this.label39.AutoSize = true;
-            this.label39.Font = new System.Drawing.Font("Bahnschrift", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label39.Location = new System.Drawing.Point(139, 186);
-            this.label39.Name = "label39";
-            this.label39.Size = new System.Drawing.Size(11, 18);
-            this.label39.TabIndex = 25;
-            this.label39.Text = ":";
-            // 
-            // birthno
-            // 
-            this.birthno.AutoSize = true;
-            this.birthno.Font = new System.Drawing.Font("Bahnschrift", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.birthno.Location = new System.Drawing.Point(156, 186);
-            this.birthno.Name = "birthno";
-            this.birthno.Size = new System.Drawing.Size(44, 18);
-            this.birthno.TabIndex = 26;
-            this.birthno.Text = "value";
+            this.timer1.Tick += new System.EventHandler(this.timer1_Tick);
             // 
             // adult_regcard
             // 
@@ -873,5 +879,6 @@
         public System.Windows.Forms.Label birthno;
         private System.Windows.Forms.Label label39;
         private System.Windows.Forms.Label label38;
+        private System.Windows.Forms.Timer timer1;
     }
 }

@@ -605,5 +605,10 @@ namespace Vaccination_System
             gender.Text = String.Empty;
             vacname.Items.Clear();
         }
+
+        private void teenagervac_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

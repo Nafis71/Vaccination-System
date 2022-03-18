@@ -702,6 +702,7 @@
             this.Controls.Add(this.groupBox1);
             this.Name = "teenagervac";
             this.Size = new System.Drawing.Size(795, 581);
+            this.Load += new System.EventHandler(this.teenagervac_Load);
             this.groupBox2.ResumeLayout(false);
             this.groupBox2.PerformLayout();
             this.groupBox3.ResumeLayout(false);
